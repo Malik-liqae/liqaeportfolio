@@ -1,0 +1,1280 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Malik Liqa-e-Muhammad — Portfolio</title>
+    <link rel="icon" type="image/png" href="ml.jpg">
+    <meta name="description"
+        content="Malik Liqa-e-Muhammad — Software Engineer & Designer. React, Python, C/C++, SQL, UI/UX, Graphic Design. Premium portfolio." />
+
+    <!-- Fonts + Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <style>
+        :root {
+            --ocean: #00ff99;
+            --ocean-dark: #00cc7a;
+            --bg-dark: #000;
+            --glass: rgba(255, 255, 255, 0.07);
+            --ease: cubic-bezier(.4, 0, .2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-dark);
+            color: #e6f9f0;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #particles-js {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: radial-gradient(circle at top, #001a12, #000);
+        }
+
+        .site {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 60px;
+            position: sticky;
+            top: 0;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            z-index: 1000;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand .logo {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--ocean);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 800;
+            color: #000;
+            box-shadow: 0 0 12px var(--ocean);
+        }
+
+        nav a {
+            margin: 0 14px;
+            text-decoration: none;
+            color: #bbb;
+            font-weight: 600;
+            position: relative;
+            transition: color .3s var(--ease);
+        }
+
+        nav a:hover {
+            color: var(--ocean);
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--ocean);
+            transition: width .3s var(--ease);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .cta {
+            padding: 8px 18px;
+            border-radius: 10px;
+            background: var(--ocean);
+            color: #000;
+            font-weight: 700;
+            transition: all .3s var(--ease);
+            box-shadow: 0 0 12px rgba(0, 255, 153, 0.5);
+        }
+
+        .cta:hover {
+            background: var(--ocean-dark);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 50px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.4rem;
+            color: var(--ocean);
+            text-shadow: 0 0 15px rgba(0, 255, 153, 0.4);
+        }
+
+        .section-title .sub-muted {
+            color: #999;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        /* ---------------- Hero Section ---------------- */
+        #hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #051c175e 0%, #0a0f0d 100%);
+            color: #e6ffee;
+            padding: 0 20px;
+            position: relative;
+            overflow: hidden;
+
+            padding: 80px 20px;
+        }
+
+
+
+
+
+        /* Floating gradient glow */
+        #hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: rgba(0, 255, 170, 0.15);
+            top: -150px;
+            left: -150px;
+            filter: blur(150px);
+            animation: floatGlow 8s infinite alternate ease-in-out;
+        }
+
+        /* Content */
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        /* Headline */
+        #hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #00ffae;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            animation: fadeInDown 1s ease both;
+        }
+
+        #hero .highlight {
+            color: #e6ffee;
+            text-shadow: 0 0 20px #00ffae, 0 0 40px rgba(0, 255, 170, 0.6);
+        }
+
+        /* Subtitle */
+        #hero p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #c8f7e9;
+            margin-bottom: 30px;
+            animation: fadeInUp 1.2s ease both;
+        }
+
+        /* CTA Button */
+        #hero .cta {
+            display: inline-block;
+            padding: 14px 36px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #0a0f0d;
+            background: #00ffae;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 0 20px rgba(0, 255, 170, 0.7);
+            transition: all 0.3s ease;
+            animation: fadeInUp 1.5s ease both;
+        }
+
+        #hero .cta:hover {
+            background: transparent;
+            color: #00ffae;
+            border: 2px solid #00ffae;
+            box-shadow: 0 0 25px rgba(0, 255, 170, 1);
+            transform: translateY(-3px);
+        }
+
+        /* ---------------- Animations ---------------- */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes floatGlow {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(40px);
+            }
+        }
+
+        /* ---------------- About Section ---------------- */
+        #about {
+            padding: 80px 10%;
+            background: #0a0f0d;
+            color: #e6ffee;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #about::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            left: -50px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(0, 255, 170, 0.2), transparent 70%);
+            filter: blur(80px);
+            animation: floatGlow 6s infinite alternate ease-in-out;
+        }
+
+        .hero-video {
+            width: 100%;
+            max-width: 600px;
+            height: 350px;
+            /* set a fixed height */
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            object-fit: cover;
+            /* zooms video to fill box */
+            background-color: transparent;
+            /* ensure no black background */
+        }
+
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            align-items: center;
+            gap: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .about-grid img {
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            border: 4px solid #00ffae;
+            box-shadow: 0 0 30px rgba(0, 255, 170, 0.7);
+            animation: pulseGlow 3s infinite ease-in-out;
+            transition: transform 0.4s ease;
+        }
+
+        .about-grid img:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 0 40px rgba(0, 255, 170, 1);
+        }
+
+        .about-grid p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #d1f2e8;
+            animation: fadeInUp 1.2s ease both;
+        }
+
+        .about-grid p:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        .about-grid p:nth-child(3) {
+            animation-delay: 0.8s;
+        }
+
+        #about .section-title h2 {
+            font-size: 2.5rem;
+            color: #00ffae;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        #about .sub-muted {
+            text-align: center;
+            font-size: 1rem;
+            color: #9fe7cf;
+            margin-bottom: 40px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulseGlow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 25px rgba(0, 255, 170, 0.7);
+            }
+
+            50% {
+                box-shadow: 0 0 40px rgba(0, 255, 170, 1);
+            }
+        }
+
+        @keyframes floatGlow {
+            from {
+                transform: translateY(0px);
+            }
+
+            to {
+                transform: translateY(25px);
+            }
+        }
+
+        /* Skills Section */
+
+        #skills {
+            max-width: 50%;
+            padding: 80px 20px;
+            text-align: center;
+            margin-left: 25%;
+        }
+
+
+        #skills .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--ocean);
+            margin-bottom: 8px;
+        }
+
+        #skills .sub-muted {
+            font-size: 1rem;
+            color: #aaa;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+            margin-top: 50px;
+        }
+
+        .skill {
+            height: 130px;
+            /* Fixed height for equal size */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 16px;
+            background: rgba(0, 0, 0, 0.75);
+            border: 1px solid rgba(0, 255, 153, 0.3);
+            box-shadow: 0 0 20px rgba(0, 255, 153, 0.15);
+
+            font-weight: 600;
+            font-size: 15px;
+            color: #e6f9f0;
+            transition: all 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill:hover {
+            transform: translateY(-8px) scale(1.05);
+            border-color: var(--ocean);
+            box-shadow: 0 0 25px rgba(0, 255, 153, 0.45), inset 0 0 18px rgba(0, 255, 153, 0.2);
+            color: var(--ocean);
+        }
+
+        .skill i {
+            font-size: 28px;
+            margin-bottom: 12px;
+            color: var(--ocean);
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .skill:hover i {
+            transform: rotate(8deg) scale(1.25);
+            color: #00ffaa;
+        }
+
+        .skill::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(120deg,
+                    transparent,
+                    rgba(0, 255, 153, 0.2),
+                    transparent);
+            transform: rotate(25deg);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .skill:hover::before {
+            opacity: 1;
+            animation: shine 1.2s forwards;
+        }
+
+        @keyframes shine {
+            0% {
+                transform: translateX(-100%) rotate(25deg);
+            }
+
+            100% {
+                transform: translateX(100%) rotate(25deg);
+            }
+        }
+
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(410px, 1fr));
+            gap: 46px;
+        }
+
+        .project-card {
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            display: flex;
+            flex-direction: column;
+            transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+            box-shadow: 0 0 15px rgba(0, 255, 153, 0.08);
+        }
+
+        .hero-img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 3px solid #00c896;
+            margin-bottom: 20px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .hero-img:hover {
+            transform: scale(1.08);
+        }
+
+        .project-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 0 25px rgba(0, 255, 153, 0.3);
+        }
+
+        .project-media {
+            padding: 24px;
+            font-size: 26px;
+            color: var(--ocean);
+        }
+
+        .project-body {
+            padding: 24px;
+        }
+
+        .tech-stack {
+            margin-top: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tech-stack span {
+            background: linear-gradient(135deg, #00695c, #00695c);
+            /* ocean green shades */
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .project-desc {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: linear-gradient(135deg, rgba(0, 230, 168, 0.15), rgba(0, 105, 92, 0.2));
+            border-left: 4px solid #00e6a8;
+            padding: 12px 16px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        /* hover glow */
+        .project-desc:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0, 230, 168, 0.4);
+        }
+
+        /* highlight keywords */
+        .project-desc span {
+            color: #00e6a8;
+            font-weight: 600;
+        }
+
+
+        /* Hover animation */
+        .tech-stack span:hover {
+            transform: translateY(-3px) scale(1.05);
+            background: linear-gradient(135deg, #00c896, #004d40);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+        }
+
+
+        .project-media img {
+            width: 100%;
+            max-width: 100%;
+            /* adjust size as needed */
+            height: auto;
+            border-radius: 12px;
+            /* rounded corners */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            /* subtle shadow */
+            object-fit: cover;
+        }
+
+        .glass-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            font-weight: 700;
+            color: #e6f9f0;
+            transition: all .2s var(--ease);
+            margin-top: 14px;
+        }
+
+        .resume-btn {
+            border: 2px solid #00c896;
+            color: #00c896;
+            background: transparent;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .resume-btn:hover {
+            background: #00c896;
+            color: #000;
+        }
+
+        .glass-cta:hover {
+            color: var(--ocean);
+            background: rgba(0, 255, 153, 0.15);
+            transform: translateY(-3px);
+        }
+
+        /* Contact */
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            /* makes it responsive */
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            font-size: 1rem;
+            color: #e6eef5;
+            /* adjust based on your theme */
+            gap: 10px;
+        }
+
+        .info-item a {
+            color: #e6eef5;
+            /* match your theme */
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .info-item a:hover {
+            color: #4caf50;
+            /* green hover */
+        }
+
+        .info-item i {
+            font-size: 1.2rem;
+            color: #4caf50;
+            /* green accent */
+        }
+
+        .contact-form {
+            max-width: 520px;
+            margin: auto;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 14px;
+            background: rgba(255, 255, 255, 0.07);
+            color: white;
+            font-size: 15px;
+        }
+
+        .contact-form button {
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: var(--ocean);
+            color: #000;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all .3s var(--ease);
+            width: 100%;
+            box-shadow: 0 0 15px rgba(0, 255, 153, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 35px;
+            font-size: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+        }
+
+        .footer-socials {
+            margin-top: 14px;
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+        }
+
+        .footer-socials a {
+            font-size: 22px;
+            color: #aaa;
+            transition: all .3s var(--ease);
+        }
+
+        .footer-socials a:hover {
+            color: var(--ocean);
+            transform: scale(1.25);
+            text-shadow: 0 0 12px var(--ocean);
+        }
+
+        .flutter-green {
+            filter: invert(52%) sepia(90%) saturate(400%) hue-rotate(85deg) brightness(95%) contrast(92%);
+        }
+
+
+        /* ---------------- Responsive Design ---------------- */
+        @media (max-width: 1100px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .about-grid img {
+                margin: 0 auto 30px auto;
+            }
+        }
+
+        @media (max-width: 900px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+                padding: 18px 20px;
+            }
+
+            section {
+                padding: 70px 18px;
+            }
+
+            #about {
+                padding: 60px 4%;
+            }
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 14px 8px;
+            }
+
+            nav {
+                width: 100%;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: flex-start;
+            }
+
+            nav a {
+                margin: 0 8px 8px 0;
+                font-size: 15px;
+            }
+
+            .brand .logo {
+                width: 38px;
+                height: 38px;
+                font-size: 1.1rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.5rem !important;
+            }
+
+            .skills-grid {
+                gap: 14px;
+            }
+
+            .projects-grid {
+                gap: 14px;
+            }
+        }
+
+        @media (max-width: 540px) {
+            #hero h1 {
+                font-size: 2rem;
+            }
+
+            #hero p {
+                font-size: 1rem;
+            }
+
+            #hero .cta {
+                padding: 10px 18px;
+                font-size: 0.95rem;
+            }
+
+            .about-grid img {
+                width: 160px;
+                height: 160px;
+            }
+
+            .skill {
+                font-size: 13px;
+                height: 100px;
+            }
+
+            .project-card {
+                font-size: 14px;
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+                font-size: 13px;
+                padding: 10px;
+            }
+
+            .contact-form button {
+                padding: 10px;
+                font-size: 15px;
+            }
+
+            footer {
+                font-size: 12px;
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js"></div>
+    <div class="site">
+
+        <!-- Header -->
+        <header>
+            <div class="brand">
+                <div class="logo">ML</div>
+                <div>
+                    <div style="font-weight:800">Malik Liqa-e-Muhammad</div>
+                </div>
+            </div>
+            <nav>
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <!-- Hero -->
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <img src="liqae.jpg" alt="Malik Liqa-e-Muhammad" class="hero-img" />
+                <h1>Hi, I'm <span class="highlight">Malik Liqa-e-Muhammad</span></h1>
+                <p>
+                    Software Engineer & Creative Designer — passionate about building
+                    <b>innovative solutions</b>, blending <b>technology</b> with
+                    <b>creativity</b> to deliver impactful digital experiences.
+                </p>
+                <div class="hero-buttons">
+                    <a class="cta" href="#contact"><i class="fa-regular fa-paper-plane"></i> Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <div class="sub-muted">Who I am & what I do</div>
+            </div>
+            <div class="about-grid">
+                <video autoplay loop muted playsinline class="hero-video">
+                    <source src="yt.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p> I am <b>Malik Liqa-e-Muhammad</b>, a dedicated <b>Software Engineer & Creative Designer</b> who
+                    blends <b>technology</b> with <b>creativity</b> to deliver powerful digital experiences. My
+                    expertise spans across <b>Graphic Design, Web Development, App Development, and
+                        Networking</b>—allowing me to craft solutions that are not only <b>functional</b> but also
+                    <b>visually captivating</b>. I thrive on turning ideas into reality, creating designs and
+                    applications that help businesses grow, engage their audience, and leave a lasting impact.
+                </p>
+                <p>
+                    My experience includes developing <b>real-world software solutions</b> — from a full-stack
+                    <b>Point of Sale (POS) System</b> and a dynamic <b>School Portal</b> to an advanced
+                    <b>Gunshot Detection System</b> with PTZ camera integration. Each project highlights my ability
+                    to combine <b>design precision</b> with <b>technical innovation</b>, delivering products
+                    that are both <b>functional</b> and <b>visually compelling</b>.
+                </p>
+
+                <p> I excel at the crossroads of <b>UI/UX design</b> and <b>software development</b>, where creativity
+                    meets technology to deliver seamless digital experiences. By blending aesthetics with functionality,
+                    I craft <b>professional-grade products</b> that not only look exceptional but also perform
+                    flawlessly. My mission is to harness technology to <b>solve real-world challenges</b>, empower
+                    communities, and drive <b>innovation through design</b> that truly inspires. </p>
+
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <div class="section-title">
+                <h2>Skills</h2>
+                <div class="sub-muted">Languages, frameworks & tools</div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill"><i class="fa-brands fa-react"></i> React.js</div>
+                <div class="skill"><i class="fa-brands fa-js"></i> JavaScript / TypeScript</div>
+                <div class="skill"><i class="fa-brands fa-python"></i> Python / Flask / Django</div>
+                <div class="skill"><i class="fa-solid fa-code"></i> C / C++ / C sharp / C#</div>
+                <div class="skill"><i class="fa-solid fa-database"></i> SQL / PostgreSQL</div>
+                <div class="skill"><i class="fa-brands fa-node-js"></i> Node.js</div>
+                <div class="skill"><i class="fa-solid fa-pen-nib"></i> UI / UX Design</div>
+                <div class="skill"><i class="fa-solid fa-palette"></i> Canva</div>
+                <div class="skill"><i class="fa-brands fa-figma"></i> Figma</div>
+                <div class="skill"><i class="fa-solid fa-diagram-project"></i> Justinmind</div>
+                <div class="skill"><i class="fa-brands fa-php"></i> PHP</div>
+                <div class="skill"><i class="fa-brands fa-react"></i> React Native</div>
+                <div class="skill"><i class="fa-brands fa-html5"></i> HTML</div>
+                <div class="skill"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-plain.svg" width="20"
+                        height="20" class="flutter-green"> Flutter
+                </div>
+
+
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <div class="section-title">
+                <h2>Projects</h2>
+                <div class="sub-muted">Highlights of my work</div>
+            </div>
+            <div class="projects-grid">
+
+
+                <!-- GPR Data Visualization -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="gpr1.png" alt="GPR Data Visualization" />
+                    </div>
+                    <div class="project-body">
+                        <h3>GPR Data Analysis & Visualization</h3>
+                        <p class="project-desc">
+                            <strong>GPR Data Visualization</strong> — a <span>Flask + React</span> platform
+                            for processing large <span>CSV datasets</span> and generating
+                            <span>A-, B-, and C-Scan heatmaps</span> with <span>advanced scientific visualization</span>
+                            for research and engineering insights.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Flask</span>
+                            <span>Python</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+                            <i class="fa-solid fa-eye"></i> View Details
+                        </a> -->
+                    </div>
+                </article>
+
+
+                <!-- Carbon Footprint Monitoring -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="carbon.png" alt="GPR Data Visualization" />
+                    </div>
+                    <div class="project-body">
+                        <h3>Carbon Footprint Monitoring</h3>
+                        <p class="project-desc">
+                            <strong>GreenTrack</strong> — developed and deployed
+                            <span>cross-platform React Native apps</span> with a
+                            <span>Django + PostgreSQL backend</span> for <span>plant health monitoring</span>
+                            and <span>carbon tracking</span>. Includes <span>secure Nginx integration</span>
+                            and full <span>app store publication</span> for reliable cross-device access.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>React Native</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+                            <i class="fa-solid fa-eye"></i> View Details
+                        </a> -->
+                    </div>
+                </article>
+
+                <!-- Train Signal System -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="trainsignal.png" alt="Train Signal System" />
+                    </div>
+                    <div class="project-body">
+                        <h3>Train Signal System</h3>
+                        <p class="project-desc">
+                            <strong>Signal Visualizer</strong> — a real-time platform using
+                            <span>React + CSS</span> for the frontend and <span>Flask</span> for the backend,
+                            enabling <span>live sensor data processing</span> with dynamic
+                            <span>color-based signal visualization</span> for monitoring and analysis.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Flask</span>
+                            <span>JSON File Handling</span>
+                            <!-- <a class="glass-cta" href="#">
+                                <i class="fa-solid fa-eye"></i> View Details
+                            </a> -->
+                        </div>
+                </article>
+
+                <!-- School Portal (Advanced) -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="school.png" alt="School Portal" />
+                    </div>
+                    <div class="project-body">
+                        <h3>School Portal</h3>
+                        <p class="project-desc">
+                            <strong>Student Management Portal</strong> — a full-stack platform with a
+                            <span>React frontend</span>, <span>Django backend</span>, and
+                            <span>PostgreSQL database</span>. It enables <span>secure data handling</span>,
+                            <span>user role management</span>, and <span>end-to-end business operations</span>
+                            in one centralized system.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+                            <i class="fa-solid fa-eye"></i> View Details
+                        </a> -->
+                    </div>
+                </article>
+
+                <!-- POS System (PHP Version) -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="pos.png" alt="POS System" />
+                    </div>
+                    <div class="project-body">
+                        <h3>POS System</h3>
+                        <p class="project-desc">
+                            <strong>POS System</strong> — a complete solution built with
+                            <span>HTML + PHP</span>, providing <span>inventory management</span>,
+                            <span>real-time sales reporting</span>, and <span>multi-store support</span>.
+                            Designed for <span>restaurants</span>, <span>stationery shops</span>,
+                            and <span>malls</span> to streamline daily operations and track performance efficiently.
+                        </p>
+
+                        </p>
+
+                        <div class="tech-stack">
+                            <span> HTML</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+                            <i class="fa-solid fa-eye"></i> View Details
+                        </a> -->
+                    </div>
+                </article>
+
+                <!-- eCommerce for Agriculture -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="agri.png" alt="AgriRent" />
+                    </div>
+                    <div class="project-body">
+                        <h3>AgriRent</h3>
+                        <p class="project-desc">
+
+                            <strong>AgriRent</strong> — a modern platform built with
+                            <span>React</span> + <span>Flask</span> for selling and managing
+                            <span>agricultural equipment</span> and <span>heavy machinery</span>.
+                            Designed to empower <span>farmers</span> and <span>corporate-level shops</span>
+                            with streamlined <span>rentals</span>, <span>sales</span>, and
+                            <span>inventory tracking</span>.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Flask</span>
+                            <span>SQL</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+                            <i class="fa-solid fa-eye"></i> View Details
+                        </a> -->
+                    </div>
+                </article>
+                <!-- Timelapse Maker Website -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="lapse.png" alt="Timelapse Maker Website" />
+                    </div>
+                    <div class="project-body">
+                        <h3>Timelapse Maker</h3>
+                        <p class="project-desc">
+                            <strong>Timelapse Maker</strong> — an innovative web app built with
+                            <span>React</span> and <span>Flask</span>, designed to transform
+                            <span>multiple images</span> into a seamless <span>timelapse video</span>.
+                            Users can upload a <span>ZIP folder</span> of pictures, adjust
+                            <span>frame settings</span>, and instantly generate professional-grade
+                            timelapse videos.
+                            The system leverages <span>local storage</span> for smooth file handling
+                            and provides a simple, user-friendly interface for photographers,
+                            content creators, and businesses.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Flask</span>
+                            <span>Local Storage</span>
+                            <span>Python</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+            <i class="fa-solid fa-eye"></i> View Demo
+        </a> -->
+                    </div>
+                </article>
+
+                <!-- Gunshot/Scream/GlassBreak Detection System -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="security.png" alt="Gunshot/Scream/GlassBreak Detection System" />
+                    </div>
+                    <div class="project-body">
+                        <h3>Gunshot / Scream / GlassBreak Detection & Alert System</h3>
+                        <p class="project-desc">
+                            <strong>Surveillance Security System</strong> — a real-time acoustic
+                            event detection platform designed to identify <span>gunshots</span>,
+                            <span>screams</span>, and <span>glass-breaking sounds</span>.
+                            Integrated with a professional <span>GUI</span> and <span>camera controls</span>,
+                            the system enables automatic <span>PTZ movement</span>, instant
+                            <span>alert notifications</span>, and secure <span>REST API communication</span>.
+                            Built for high-security environments to enhance situational awareness
+                            and response time.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Tkinter</span>
+                            <span>SQLite</span>
+                            <span>REST APIs</span>
+                        </div>
+                        <!-- <a class="glass-cta" href="#">
+            <i class="fa-solid fa-eye"></i> View Details
+        </a> -->
+                    </div>
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact">
+            <div class="section-title">
+                <h2>Contact</h2>
+                <div class="sub-muted">Let’s connect</div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fa-regular fa-envelope"></i>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=malikliqae23@gmail.com" target="_blank">
+                        malikliqae23@gmail.com
+                    </a>
+                </div>
+                <div class="info-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <a href="https://wa.me/923302833331" target="_blank">
+                        +92 330 2833331
+                    </a>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Lahore, Pakistan</span>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" onsubmit="event.preventDefault();alert('Message sent!');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+                <button type="submit"><i class="fa-regular fa-paper-plane"></i> Send</button>
+            </form>
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            © <span id="year"></span> Malik Liqa-e-Muhammad — All Rights Reserved
+            <div class="footer-socials">
+                <a href="https://github.com/Malik-liqae"><i class="fa-brands fa-github"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:malikliqae23@gmail.com" target="_blank">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 90 },
+                "color": { "value": "#00ff99" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.5 },
+                "size": { "value": 3 },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 160,
+                    "color": "#00ff99",
+                    "opacity": 0.4,
+                    "width": 1
+                },
+                "move": { "enable": true, "speed": 2.2 }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": true, "mode": "grab" },
+                    "onclick": { "enable": true, "mode": "push" }
+                },
+                "modes": {
+                    "grab": { "distance": 220, "line_linked": { "opacity": 0.8 } },
+                    "push": { "particles_nb": 5 }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+
+</html>
